@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartScheduler.Common", "SmartScheduler.Common\SmartScheduler.Common.csproj", "{372A30A2-D93A-777F-C21E-7CAC5A10CC22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartScheduler.Data", "SmartScheduler.Data\SmartScheduler.Data.csproj", "{8B145CEB-7A0B-F705-5102-A4F92D1C6D0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartScheduler.Infra", "SmartScheduler.Infra\SmartScheduler.Infra.csproj", "{AB73B52D-0DFB-63C8-0513-FC19D787BE46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartScheduler.Services", "SmartScheduler.Services\SmartScheduler.Services.csproj", "{0798519F-A00B-F0D5-8C98-033F3F07C0B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSchedulerFA", "SmartSchedulerFA\SmartSchedulerFA.csproj", "{070664E2-34D7-D8D7-0571-08A91BC41601}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartScheduler.Domain", "SmartScheduler.Domain\SmartScheduler.Domain.csproj", "{F2798926-1426-4D81-85CA-D4FC495DC02D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{372A30A2-D93A-777F-C21E-7CAC5A10CC22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{372A30A2-D93A-777F-C21E-7CAC5A10CC22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{372A30A2-D93A-777F-C21E-7CAC5A10CC22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{372A30A2-D93A-777F-C21E-7CAC5A10CC22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B145CEB-7A0B-F705-5102-A4F92D1C6D0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B145CEB-7A0B-F705-5102-A4F92D1C6D0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B145CEB-7A0B-F705-5102-A4F92D1C6D0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B145CEB-7A0B-F705-5102-A4F92D1C6D0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB73B52D-0DFB-63C8-0513-FC19D787BE46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB73B52D-0DFB-63C8-0513-FC19D787BE46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB73B52D-0DFB-63C8-0513-FC19D787BE46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB73B52D-0DFB-63C8-0513-FC19D787BE46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0798519F-A00B-F0D5-8C98-033F3F07C0B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0798519F-A00B-F0D5-8C98-033F3F07C0B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0798519F-A00B-F0D5-8C98-033F3F07C0B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0798519F-A00B-F0D5-8C98-033F3F07C0B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{070664E2-34D7-D8D7-0571-08A91BC41601}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{070664E2-34D7-D8D7-0571-08A91BC41601}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{070664E2-34D7-D8D7-0571-08A91BC41601}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{070664E2-34D7-D8D7-0571-08A91BC41601}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2798926-1426-4D81-85CA-D4FC495DC02D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2798926-1426-4D81-85CA-D4FC495DC02D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2798926-1426-4D81-85CA-D4FC495DC02D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2798926-1426-4D81-85CA-D4FC495DC02D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {393F47D8-71DC-447F-9486-A12D0E2276B2}
+	EndGlobalSection
+EndGlobal
